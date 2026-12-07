@@ -2,8 +2,6 @@
 
 # Hi, I'm Tatiana
 
-### Product Owner @ AvanceeSoftware
-
 🎓 MSc in Cybersecurity & Digital Forensics @ ULO
 📍 Leiria, Portugal
 
